@@ -175,9 +175,7 @@ export default function ForMineGallery() {
     const prevTitle = document.title;
     if (!isUnlocked) {
       document.title =
-        language === 'pt'
-          ? 'Contagem para 2027 • A Nossa Galeria'
-          : 'Countdown to 2027 • The Gallery of Us';
+        language === 'pt' ? 'Contagem para 2027' : 'Countdown to 2027';
     } else {
       document.title =
         language === 'pt'

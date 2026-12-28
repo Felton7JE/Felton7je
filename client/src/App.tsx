@@ -17,7 +17,7 @@ function ForMineRoute() {
         <div className="fixed inset-0 flex flex-col items-center justify-center bg-[#0c0a09] text-[#e3b978] gap-3">
           <div className="w-8 h-8 rounded-full border-2 border-[#e3b978]/30 border-t-[#e3b978] animate-spin" />
           <span className="text-xs font-mono uppercase tracking-[0.22em] text-[#cfc2b0]">
-            Carregando Galeria 3D...
+            2027...
           </span>
         </div>
       }
